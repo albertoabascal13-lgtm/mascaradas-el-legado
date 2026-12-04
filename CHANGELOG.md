@@ -1,5 +1,23 @@
 # Registro de cambios
 
+## 2.0 — diciembre de 2026 · el remake
+
+Remake completo del juego, hecho desde cero sobre lo aprendido en la 1.0. Sustituye a la primera versión publicada, que sigue en el historial del repositorio.
+
+- **Gráficos nuevos** a 480×270: personajes más grandes y animados, fondos con más capas y retratos animados en los diálogos, muchos redibujados a partir de fotografías de mascaradas reales.
+- **Luz de lumbre** en los doce niveles de noche: las hogueras proyectan la sombra de los personajes, iluminan el lado que mira al fuego y dan brillo a las llamas. Se activa y desactiva con la tecla V.
+- **Trece niveles rediseñados**, de Aliste a la ciudad, con ambiente sonoro y sustos propios en cada uno.
+- **Jefes con fases** y retrato.
+- **El legado:** lo que haces en cada pueblo decide quién acude a la batalla final.
+- **Pliegos de cordel**, uno escondido en cada nivel.
+- **Tres cinemáticas** hechas con el propio motor: el rapto, la llegada del Olvido y el alba.
+- Combate ampliado: remates, golpes arriba y abajo y la cencerrada.
+- **Código de partida** para llevar el progreso a otro navegador o aparato.
+- Opciones de comodidad: temblor, destellos, volumen por canal, tamaño de los botones táctiles y escala de pantalla.
+- Pantalla de fuentes con los libros «Leyendas de Zamora» y «50 Lugares Mágicos de Zamora».
+
+Comprobado antes de publicar: la partida entera se juega de principio a fin, del título al «Fin de la ronda», con los trece jefes derrotados y sin un solo error. También funcionan los menús de título y pausa, el guardado y el «Continuar», y el código de partida entre dos navegadores.
+
 ## 1.0 — 18 de octubre de 2026
 
 Primera versión completa: los trece niveles, el prólogo y el epílogo, el diario de diecisiete fichas y la pantalla de fuentes.
