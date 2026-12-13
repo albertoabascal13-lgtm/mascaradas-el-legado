@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 2.1 — diciembre de 2026
+
+- **Dificultad más clara:** en el título, «Dificultad» abre un menú con Fácil, Normal y Difícil.
+- **Jefes más asequibles en Normal:** tienen un 10 % menos de vida, sueltan tres corazones a medida que pierden la suya y, si caes ante uno, vuelve algo más cansado (hasta un 30 % menos de vida).
+- Las flechas funcionan siempre en los menús, también en los de dos columnas y con el mando.
+
 ## 2.0 — diciembre de 2026 · el remake
 
 Remake completo del juego, hecho desde cero sobre lo aprendido en la 1.0. Sustituye a la primera versión publicada, que sigue en el historial del repositorio.
